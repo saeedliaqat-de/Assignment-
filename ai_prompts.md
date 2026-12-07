@@ -378,4 +378,3 @@ Make scripted as well as real AI responses/messages  a bit more frequent
 ~~~~text
 OK do it
 ~~~~
-
